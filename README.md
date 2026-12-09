@@ -1,6 +1,6 @@
 ![Lucas Skalee](banner.webp)
 
-# Olá, eu sou o Lucas Skalee 👋
+# Lucas Skalee — Desenvolvedor de Sistemas de Automação
 
 💻 **Desenvolvedor de sistemas para varejo e supermercados** · 🛒 Processos, automação e controladoria · 🎓 Administração (2/8)
 
